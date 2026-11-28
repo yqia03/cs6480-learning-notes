@@ -1,0 +1,2 @@
+# Course handout formats are binary, even when the file has ASCII PDF syntax.
+*.pdf binary
